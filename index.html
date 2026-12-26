@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Yanelle Studio Architecture</title>
+<meta name="claude:search" content="Design concept for an architecture studio landing page; the studio is not a real business. The first screen is a draggable sketch-to-photo comparison of a modern house. Scrolling moves the camera left and right along the house, in through its doors and through its walls from room to room, each with its own content, then on to sample projects, questions and a form for asking the designer to build a similar website.">
+<meta name="description" content="A design concept for an architecture studio website. Walk through a house from ink sketch to finished rooms.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&family=Marcellus&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#projects">Skip to projects</a>
+
+<header id="top">
+  <nav aria-label="Studio"><a href="#sky">Find Your Sky</a><a href="#contact">Get in Touch</a></nav>
+  <a class="mark" href="#home" aria-label="Yanelle Studio Architecture, back to top"><b>YANELLE</b><span>STUDIO ARCHITECTURE</span></a>
+  <nav aria-label="Work"><a href="#residences">Global Residences</a><a href="#projects">View Projects</a></nav>
+  <button id="burger" aria-expanded="false" aria-controls="menu" aria-label="Menu"><i></i><i></i></button>
+</header>
+<div id="menu" hidden>
+  <a href="#home">The Pavilion</a><a href="#sky">Find Your Sky</a><a href="#projects">View Projects</a><a href="#residences">Global Residences</a><a href="#contact">Get in Touch</a>
+</div>
+
+<main>
+<section id="dive" aria-label="Walk through The Pavilion">
+  <div id="stage">
+    <canvas id="view" role="img" aria-label="The Pavilion, a two-storey house in cedar, concrete and glass beside a pool, shown as an ink sketch and as a photograph"></canvas>
+    <div id="tint" aria-hidden="true"></div>
+    <div id="shade" aria-hidden="true"></div>
+
+    <div id="split">
+      <button id="handle" role="slider" aria-label="Reveal sketch or photo" aria-valuemin="0" aria-valuemax="100" aria-valuenow="73">
+        <span>SKETCH</span><svg width="24" height="12" viewBox="0 0 24 12" aria-hidden="true"><path d="M8 0v12L1 6zM16 0v12l7-6z" fill="currentColor"/></svg><span>PHOTO</span>
+      </button>
+    </div>
+
+    <div class="panel" id="intro">
+      <div class="say">
+        <p class="label">Design concept</p>
+        <h1><span>From Sketch</span><span>To Reality</span></h1>
+        <p>A concept website for an architecture studio. Scroll to walk through the house.</p>
+      </div>
+      <div class="cards">
+        <button class="card next" data-go="0"><img src="assets/photo-m.webp" alt=""><span><small>NEXT</small><b>The Pavilion Pool</b><em>6,400 sq ft, Austin TX</em></span><i aria-hidden="true"><svg width="8" height="12" viewBox="0 0 8 12"><path d="M1.5 1l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></i></button>
+        <div class="card year"><small>01 / 04</small><strong>2025</strong><em>completed</em></div>
+      </div>
+      <div class="hint" aria-hidden="true"><i></i><b>SCROLL TO EXPLORE</b><span>DRAG TO REVEAL</span></div>
+    </div>
+
+    <article class="panel room" data-name="Left wing">
+      <div class="say"><p class="label">The studio</p><h2>Every house starts as a drawing</h2>
+      <p>We sketch on the site before we open a computer. This is the first drawing of The Pavilion, and the house that came from it.</p></div>
+    </article>
+
+    <article class="panel room" data-name="Right wing">
+      <div class="say"><p class="label">Materials</p><h2>Built from four materials</h2>
+      <p>Concrete, cedar, stone and glass, inside and out. None of them needs paint, and all of them look better with age.</p></div>
+      <ul class="card list swatch">
+        <li><i style="background:#a9a6a0"></i><span><b>Concrete</b>Walls, terraces and the pool edge</span></li>
+        <li><i style="background:#9a5a30"></i><span><b>Timber</b>Cedar walls and ceilings, oak furniture</span></li>
+        <li><i style="background:#d9cdb8"></i><span><b>Stone</b>Travertine floors that run outdoors</span></li>
+        <li><i style="background:#7fa9ab"></i><span><b>Glass</b>Floor to ceiling, shaded by the roof</span></li>
+      </ul>
+    </article>
+
+    <article class="panel room" data-name="Living Room">
+      <div class="say"><p class="label">In the living room</p><h2>One studio, inside and out</h2>
+      <p>The same architects design the building, the rooms and the garden, so nothing is left to match up later.</p></div>
+      <ul class="card list">
+        <li><b>Architecture</b>New private houses, from first sketch to handover</li>
+        <li><b>Interiors</b>Joinery, lighting and furniture</li>
+        <li><b>Landscape</b>Pools, terraces and planting</li>
+        <li><b>Renewal</b>Additions to houses worth keeping</li>
+      </ul>
+    </article>
+
+    <article class="panel room" data-name="Dining Room">
+      <div class="say"><p class="label">At the dining table</p><h2>How we work with you</h2>
+      <p>Four stages. You approve each one before the next begins.</p></div>
+      <ol class="card list steps">
+        <li><b>Visit</b>We walk the site with you and sketch</li>
+        <li><b>Design</b>Plans, a model and a budget</li>
+        <li><b>Detail</b>Materials, joinery and lighting</li>
+        <li><b>Build</b>Site visits through to handover</li>
+      </ol>
+    </article>
+
+    <article class="panel room" data-name="Primary Suite" id="skyroom">
+      <div class="say"><p class="label">Upstairs, in the bedroom</p><h2>When are you home the most?</h2>
+      <p>Sunlight decides where each room should go. Pick a time of day.</p></div>
+      <div class="card sky">
+        <div class="seg" role="group" aria-label="Time of day"><button data-sky="0" aria-pressed="false">Morning</button><button data-sky="1" aria-pressed="false">Midday</button><button data-sky="2" aria-pressed="true">Evening</button></div>
+        <div class="sun"><svg viewBox="0 0 240 92" aria-hidden="true"><path d="M20 80A100 74 0 0 1 220 80" fill="none" stroke="#c9ced3" stroke-width="1.5" stroke-dasharray="3 5"/><path d="M6 80h228" stroke="#14171a" stroke-width="1.5"/><path d="M88 80V58l-8-1v-5l82 0v5l-8 1v22" fill="#14171a"/><circle id="orb" r="10" fill="#e2923a"/></svg></div>
+        <div aria-live="polite"><b id="skyT"></b><p id="skyP"></p></div>
+      </div>
+    </article>
+
+    <article class="panel room" data-name="The whole house">
+      <div class="say"><p class="label">End of the walk</p><h2>Like how this works?</h2>
+      <p>This house and studio are a design concept. I can build a website like it for your business.</p>
+      <p class="acts"><a class="btn" href="#contact">Contact me</a><a class="btn ghost" href="#projects">Keep looking</a></p></div>
+    </article>
+
+    <button id="pill"><span class="map"><img src="assets/sketch-m.webp" alt=""><i></i></span><small>Next</small><b></b><svg width="12" height="8" viewBox="0 0 12 8" aria-hidden="true"><path d="M1 1.5l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></button>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="wrap head"><h2>Selected projects</h2><p>Sample projects for this concept: a house in the hills, a home above a canyon, a pavilion over a creek and a city apartment.</p></div>
+  <div class="wrap work">
+    <figure class="wide"><img src="assets/photo-p.webp" alt="The Pavilion, a two-storey cedar and concrete house, seen across its pool terrace" loading="lazy"><figcaption><b>The Pavilion</b><span>Private house, Austin TX. Two cedar wings meet around a pool.</span><em>2025</em></figcaption></figure>
+    <figure class="tall"><img src="assets/canyon.webp" alt="Double-height white living room with a travertine wall and sliding glass open to a canyon" loading="lazy"><figcaption><b>Canyon House</b><span>A double-height living room that opens fully to the hillside.</span></figcaption></figure>
+    <figure><img src="assets/creek.webp" alt="Open timber pavilion with slender columns spanning a rocky creek" loading="lazy"><figcaption><b>Creek Pavilion</b><span>A timber room for sitting out, built across the water.</span></figcaption></figure>
+    <figure><img src="assets/screen.webp" alt="Low room with wooden lattice screens, a paper lantern, lounge chairs and a deep wool rug" loading="lazy"><figcaption><b>Screen Apartment</b><span>Lattice screens and one deep rug turn a city flat into a retreat.</span></figcaption></figure>
+  </div>
+</section>
+
+<section id="residences">
+  <img src="assets/stone.webp" alt="Stone and brick house with dark timber panels, lit from inside at sunset" loading="lazy">
+  <div class="wrap"><h2>The site decides the house</h2>
+  <dl>
+    <div><dt>Open land</dt><dd>Stone and brick take the weather, and tall windows look out over the fields.</dd></div>
+    <div><dt>Hillside</dt><dd>Living rooms move to the edge, and the glass slides away so the view comes in.</dd></div>
+    <div><dt>Waterside</dt><dd>We lift the floor clear of the bank and leave the stream to run underneath.</dd></div>
+    <div><dt>City</dt><dd>Screens and curtains filter the street, and the light still reaches the back wall.</dd></div>
+  </dl></div>
+</section>
+
+<section id="questions">
+  <div class="wrap"><h2>Common questions</h2><div>
+    <details open><summary>Do I need to own land first?</summary><p>No. If you are still looking, send us the sites you are considering and we can talk through what each would allow.</p></details>
+    <details><summary>Do you work on existing houses?</summary><p>Yes. We look at the building first, then tell you whether an addition, a renovation or a new house makes more sense.</p></details>
+    <details><summary>Can you design the interiors as well?</summary><p>Yes. Joinery, lighting and furniture can be part of the same commission.</p></details>
+    <details><summary>What should I send you?</summary><p>The site address if you have one, a rough budget, when you hope to move in, and any photos of the place.</p></details>
+  </div></div>
+</section>
+
+<section id="contact">
+  <div class="pic"><img src="assets/corner.webp" alt="The cantilevered corner of The Pavilion above its stone terrace" loading="lazy"></div>
+  <div class="in"><h2>Want a website like this?</h2><p>Yanelle Studio Architecture is a design concept. Contact me to have a site like it built for you.</p>
+  <form id="form" novalidate>
+    <div class="f"><input id="f-name" autocomplete="name" placeholder=" " required><label for="f-name">Your name</label></div>
+    <div class="f"><input id="f-mail" type="email" autocomplete="email" placeholder=" " required><label for="f-mail">Email</label></div>
+    <div class="f full"><input id="f-where" placeholder=" "><label for="f-where">Your business or current website</label></div>
+    <fieldset class="full"><legend>What do you need?</legend><div class="opts">
+      <input type="radio" name="kind" id="k-new" value="Landing page" checked><label for="k-new">Landing page</label>
+      <input type="radio" name="kind" id="k-add" value="Full website"><label for="k-add">Full website</label>
+      <input type="radio" name="kind" id="k-int" value="Redesign"><label for="k-int">Redesign</label>
+      <input type="radio" name="kind" id="k-not" value="Not sure yet"><label for="k-not">Not sure yet</label>
+    </div></fieldset>
+    <div class="f full"><textarea id="f-note" rows="3" placeholder=" "></textarea><label for="f-note">Tell me more</label></div>
+    <button class="btn full" type="submit"><span id="send">Prepare my email</span><svg width="22" height="12" viewBox="0 0 22 12" aria-hidden="true"><path d="M0 6h20M15 1l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button>
+    <p class="full" id="msg" role="status"></p>
+  </form></div>
+</section>
+</main>
+
+<footer><div class="wrap">
+  <div class="top">
+    <div><p class="lead">Like this design?</p><p class="ask">Contact me to have a website like this built for you.</p><a class="btn" href="mailto:tmianelle@gmail.com?subject=I%20like%20your%20architecture%20website" target="_blank" rel="noopener">Email me</a></div>
+    <nav aria-label="Footer"><a href="#sky">Find Your Sky</a><a href="#projects">View Projects</a><a href="#residences">Global Residences</a><a href="#questions">Questions</a></nav>
+    <div class="reach"><a href="mailto:tmianelle@gmail.com" target="_blank" rel="noopener">tmianelle@gmail.com</a><a href="#contact">Get in Touch</a></div>
+  </div>
+  <a class="big" href="#home" aria-label="Yanelle, back to top"><svg viewBox="0 0 1000 168" aria-hidden="true"><text x="500" y="158" text-anchor="middle" textLength="992" lengthAdjust="spacing">YANELLE</text></svg></a>
+  <div class="base"><span>DESIGN CONCEPT</span><p>Yanelle Studio Architecture is a concept, not a working architecture practice. The projects, services and answers are made-up examples, and some of the room pictures are generated.</p></div>
+</div></footer>
+<script src="script.js"></script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
