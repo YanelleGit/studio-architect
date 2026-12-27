@@ -183,7 +183,7 @@ $$('[data-sky]').forEach((b,i)=>b.onclick=()=>sky(i)); sky(2);
 
 /* ENQUIRY. Paste a form address here (Formspree, Basin or your own) and the form sends by itself.
    While it is empty the form writes the email for the visitor instead. */
-const SEND_TO='', EMAIL='tmianelle@gmail.com';
+const SEND_TO='', EMAIL='Tmianelle@gmail.com';
 if(SEND_TO) $('#send').textContent='Send enquiry';
 $('#form').addEventListener('input',e=>{ if(e.target.checkValidity()) e.target.removeAttribute('aria-invalid'); });
 $('#form').addEventListener('submit',async e=>{
