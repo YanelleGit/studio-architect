@@ -183,7 +183,7 @@ $$('[data-sky]').forEach((b,i)=>b.onclick=()=>sky(i)); sky(2);
 
 /* ENQUIRY. Paste a form address here (Formspree, Basin or your own) and the form sends by itself.
    While it is empty the form writes the email for the visitor instead. */
-const SEND_TO='', EMAIL='Tmianelle@gmail.com';
+const SEND_TO='', EMAIL='tmianelle@gmail.com';
 if(SEND_TO) $('#send').textContent='Send enquiry';
 $('#form').addEventListener('input',e=>{ if(e.target.checkValidity()) e.target.removeAttribute('aria-invalid'); });
 $('#form').addEventListener('submit',async e=>{
@@ -202,6 +202,9 @@ $('#form').addEventListener('submit',async e=>{
   m.textContent=ok?`Your message is copied. Paste it into an email to ${EMAIL}, or `:`Send this to ${EMAIL}, or `;
   const a=document.createElement('a'); a.href=`mailto:${EMAIL}?subject=${encodeURIComponent('Website enquiry from '+data.name)}&body=${encodeURIComponent(text)}`; a.textContent='open it in your email app'; m.append(a,ok?'.':'.\n'+text);
 });
+
+/* YEAR: always the current one */
+document.querySelectorAll("[data-year]").forEach(e=>e.textContent=new Date().getFullYear());
 
 addEventListener('scroll',onScroll,{passive:true});
 let rw=0; addEventListener('resize',()=>{ if(innerWidth!==rw||stage.clientHeight!==H){ rw=innerWidth; measure(); } });

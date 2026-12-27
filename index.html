@@ -6,9 +6,9 @@
 <title>Yanelle Studio Architecture</title>
 <meta name="claude:search" content="Design concept for an architecture studio landing page; the studio is not a real business. The first screen is a draggable sketch-to-photo comparison of a modern house. Scrolling moves the camera left and right along the house, in through its doors and through its walls from room to room, each with its own content, then on to sample projects, questions and a form for asking the designer to build a similar website.">
 <meta name="description" content="A design concept for an architecture studio website. Walk through a house from ink sketch to finished rooms.">
-<link rel="icon" href="favicon.ico" sizes="48x48">
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&family=Marcellus&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -16,7 +16,7 @@
 
 <header id="top">
   <nav aria-label="Studio"><a href="#sky">Find Your Sky</a><a href="#contact">Get in Touch</a></nav>
-  <a class="mark" href="#home" aria-label="Yanelle Studio Architecture, back to top"><b>YANELLE</b> <span>STUDIO ARCHITECTURE</span></a>
+  <a class="mark" href="#home" aria-label="Yanelle Studio Architecture, back to top"><b>YANELLE</b><span>STUDIO ARCHITECTURE</span></a>
   <nav aria-label="Work"><a href="#residences">Global Residences</a><a href="#projects">View Projects</a></nav>
   <button id="burger" aria-expanded="false" aria-controls="menu" aria-label="Menu"><i></i><i></i></button>
 </header>
@@ -40,12 +40,12 @@
     <div class="panel" id="intro">
       <div class="say">
         <p class="label">Design concept</p>
-        <h1><span>From Sketch</span><span>To Reality</span></h1>
+        <h1><span>From Drafting</span><span>To Building</span></h1>
         <p>A concept website for an architecture studio. Scroll to walk through the house.</p>
       </div>
       <div class="cards">
         <button class="card next" data-go="0"><img src="assets/photo-m.webp" alt=""><span><small>NEXT</small><b>The Pavilion Pool</b><em>6,400 sq ft, Austin TX</em></span><i aria-hidden="true"><svg width="8" height="12" viewBox="0 0 8 12"><path d="M1.5 1l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></i></button>
-        <div class="card year"><small>01 / 04</small><strong>2025</strong><em>completed</em></div>
+        <div class="card year"><small>01 / 04</small><strong data-year>2026</strong><em>completed</em></div>
       </div>
       <div class="hint" aria-hidden="true"><i></i><b>SCROLL TO EXPLORE</b><span>DRAG TO REVEAL</span></div>
     </div>
@@ -111,7 +111,7 @@
 <section id="projects">
   <div class="wrap head"><h2>Selected projects</h2><p>Sample projects for this concept: a house in the hills, a home above a canyon, a pavilion over a creek and a city apartment.</p></div>
   <div class="wrap work">
-    <figure class="wide"><img src="assets/photo-p.webp" alt="The Pavilion, a two-storey cedar and concrete house, seen across its pool terrace" loading="lazy"><figcaption><b>The Pavilion</b><span>Private house, Austin TX. Two cedar wings meet around a pool.</span><em>2025</em></figcaption></figure>
+    <figure class="wide"><img src="assets/photo-p.webp" alt="The Pavilion, a two-storey cedar and concrete house, seen across its pool terrace" loading="lazy"><figcaption><b>The Pavilion</b><span>Private house, Austin TX. Two cedar wings meet around a pool.</span><em data-year>2026</em></figcaption></figure>
     <figure class="tall"><img src="assets/canyon.webp" alt="Double-height white living room with a travertine wall and sliding glass open to a canyon" loading="lazy"><figcaption><b>Canyon House</b><span>A double-height living room that opens fully to the hillside.</span></figcaption></figure>
     <figure><img src="assets/creek.webp" alt="Open timber pavilion with slender columns spanning a rocky creek" loading="lazy"><figcaption><b>Creek Pavilion</b><span>A timber room for sitting out, built across the water.</span></figcaption></figure>
     <figure><img src="assets/screen.webp" alt="Low room with wooden lattice screens, a paper lantern, lounge chairs and a deep wool rug" loading="lazy"><figcaption><b>Screen Apartment</b><span>Lattice screens and one deep rug turn a city flat into a retreat.</span></figcaption></figure>
@@ -141,7 +141,6 @@
 <section id="contact">
   <div class="pic"><img src="assets/corner.webp" alt="The cantilevered corner of The Pavilion above its stone terrace" loading="lazy"></div>
   <div class="in"><h2>Want a website like this?</h2><p>Yanelle Studio Architecture is a design concept. Contact me to have a site like it built for you.</p>
-  <p class="direct">Email <a href="mailto:Tmianelle@gmail.com">Tmianelle@gmail.com</a> or visit <a href="https://yanellegit.github.io/personal_portfolio_yanelle/">my personal portfolio</a>.</p>
   <form id="form" novalidate>
     <div class="f"><input id="f-name" autocomplete="name" placeholder=" " required><label for="f-name">Your name</label></div>
     <div class="f"><input id="f-mail" type="email" autocomplete="email" placeholder=" " required><label for="f-mail">Email</label></div>
@@ -153,7 +152,6 @@
       <input type="radio" name="kind" id="k-not" value="Not sure yet"><label for="k-not">Not sure yet</label>
     </div></fieldset>
     <div class="f full"><textarea id="f-note" rows="3" placeholder=" "></textarea><label for="f-note">Tell me more</label></div>
-    <p class="full consent">This form prepares an email for you to send. I use your details only to reply. See the <a href="privacy.html">privacy policy</a>.</p>
     <button class="btn full" type="submit"><span id="send">Prepare my email</span><svg width="22" height="12" viewBox="0 0 22 12" aria-hidden="true"><path d="M0 6h20M15 1l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button>
     <p class="full" id="msg" role="status"></p>
   </form></div>
@@ -164,11 +162,10 @@
   <div class="top">
     <div><p class="lead">Like this design?</p><p class="ask">Contact me to have a website like this built for you.</p><a class="btn" href="mailto:tmianelle@gmail.com?subject=I%20like%20your%20architecture%20website" target="_blank" rel="noopener">Email me</a></div>
     <nav aria-label="Footer"><a href="#sky">Find Your Sky</a><a href="#projects">View Projects</a><a href="#residences">Global Residences</a><a href="#questions">Questions</a></nav>
-    <div class="reach"><a href="mailto:tmianelle@gmail.com" target="_blank" rel="noopener">Tmianelle@gmail.com</a><a href="https://yanellegit.github.io/personal_portfolio_yanelle/">My portfolio</a><a href="#contact">Get in Touch</a></div>
+    <div class="reach"><a href="mailto:tmianelle@gmail.com" target="_blank" rel="noopener">tmianelle@gmail.com</a><a href="#contact">Get in Touch</a></div>
   </div>
   <a class="big" href="#home" aria-label="Yanelle, back to top"><svg viewBox="0 0 1000 168" aria-hidden="true"><text x="500" y="158" text-anchor="middle" textLength="992" lengthAdjust="spacing">YANELLE</text></svg></a>
   <div class="base"><span>DESIGN CONCEPT</span><p>Yanelle Studio Architecture is a concept, not a working architecture practice. The projects, services and answers are made-up examples, and some of the room pictures are generated.</p></div>
-  <nav class="legal" aria-label="Legal"><a href="privacy.html">Privacy policy</a><a href="terms.html">Terms of use</a><a href="cookies.html">Cookie policy</a></nav>
 </div></footer>
 <script src="script.js"></script>
 <script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
