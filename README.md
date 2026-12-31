@@ -6,4 +6,6 @@ The studio is not a working architecture practice. The projects, services and an
 
 Plain HTML, CSS and JavaScript. Open `index.html` to view it; there is nothing to build.
 
+The WordPress and Elementor version is in `wordpress/`; see `wordpress/README.md`.
+
 Like this design? Contact tmianelle@gmail.com to have a website like it built for you.
